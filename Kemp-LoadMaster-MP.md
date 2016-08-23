@@ -42,9 +42,9 @@ After around 10 minutes you will start seeing you Kemp LoadMaster devices discov
 
 Kemp LoadMaster Virtual Services and Real Servers should also be discovered later:
 
-![assets/virtual-services-view.png]
+[[assets/virtual-services-view.png]]
 
-![assets/real-servers-view.png]
+[[assets/real-servers-view.png]]
  
 You will also find performance Views and Active Alerts view. The following performance data is being gathered for Real Servers and Virtual Services:
  the total number of connections for Virtual Service
@@ -63,6 +63,6 @@ You will also find performance Views and Active Alerts view. The following perfo
 
 If you want you can lower the time interval for detecting the states of Virtual Services and Real servers:
 
-![assets/virtual-service-state.png]
+[[assets/virtual-service-state.png]]
 
-![assets/real-service-state.png]
+[[assets/real-service-state.png]]
