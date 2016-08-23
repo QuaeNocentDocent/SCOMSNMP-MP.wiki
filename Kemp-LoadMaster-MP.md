@@ -28,13 +28,23 @@ Tested environment:
 
 After importing the Kemp LoadMaster Monitoring MP please create override MP for storing your overrides also:
 
+[[assets/kemp_mp-image.png]]
+
 Than you need to discover the Kemp LoadMaster devices with discovery rule in SCOM:
+
+[[assets/discovery-rule.png]]
 
 On the Kemp devices you have to configure SNMP and enable 161 and 162 port to SCOM Management Server/s.
 If you have passive and active node of Kemp LoadMaster clusters you need to discover them trough the IPs on their management interfaces. Other way would be to discover only the VIP address but you would not be able to monitor individually as devices.
 After around 10 minutes you will start seeing you Kemp LoadMaster devices discovered in Kemp views:
 
+[[assets/kemp-devices-view.png]]
+
 Kemp LoadMaster Virtual Services and Real Servers should also be discovered later:
+
+![assets/virtual-services-view.png]
+
+![assets/real-servers-view.png]
  
 You will also find performance Views and Active Alerts view. The following performance data is being gathered for Real Servers and Virtual Services:
  the total number of connections for Virtual Service
@@ -53,3 +63,6 @@ You will also find performance Views and Active Alerts view. The following perfo
 
 If you want you can lower the time interval for detecting the states of Virtual Services and Real servers:
 
+![assets/virtual-service-state.png]
+
+![assets/real-service-state.png]
